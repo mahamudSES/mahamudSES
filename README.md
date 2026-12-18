@@ -21,12 +21,21 @@ My thesis studied how PET and PVC microplastics of different size classes affect
 
 ## Tech Stack
 **Programming & Data:** Python · NumPy · Pandas · Matplotlib · Machine Learning · SPSS
+
 **Image Analysis:** ImageJ / Fiji
+
 **GIS & Remote Sensing:** ArcGIS · QGIS · Google Earth Engine
+
 **Documentation:** LaTeX
 
+
 ## Find me
+
+<div align="center">
+  
 [LinkedIn](https://linkedin.com/in/mdmahamudhasan) · [ResearchGate](https://researchgate.net/profile/Md-Mahamud-Hasan-3) · [ORCID](https://orcid.org/0009-0005-8158-8452)
+
+</div>
 
 <!--
 **mahamudSES/mahamudSES** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
