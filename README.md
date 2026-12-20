@@ -1,7 +1,8 @@
 # Hi, I'm Md Mahamud Hasan 
 
 Research Assistant, Department of Soil, Water & Environment, University of Barishal, Bangladesh.
-M.S. in Soil and Environmental Sciences.
+
+M.S. (Thesis) in Soil and Environmental Sciences.
 
 ## Research
 My thesis studied how PET and PVC microplastics of different size classes affect the settling behavior of loam soil aggregates in freshwater and seawater under controlled laboratory conditions.
