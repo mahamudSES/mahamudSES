@@ -33,7 +33,7 @@ My thesis studied how PET and PVC microplastics of different size classes affect
 
 <div align="center">
   
-[LinkedIn](https://linkedin.com/in/mdmahamudhasan) · [ResearchGate](https://researchgate.net/profile/Md-Mahamud-Hasan-3) · [ORCID](https://orcid.org/0009-0005-8158-8452)
+[LinkedIn](https://linkedin.com/in/mdmahamudhasan) · [ResearchGate](https://researchgate.net/profile/Md-Mahamud-Hasan-3) · [ORCID](https://orcid.org/0009-0005-8158-8452) · [Portfolio](https://mahamudses.github.io/)
 
 </div>
 
